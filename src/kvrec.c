@@ -34,7 +34,7 @@ static size_t field_of_key(const uint8_t *buf, size_t len, size_t pos, size_t ke
 {
     char key[KEY_BUF_SIZE];
 
-    if (key_len >= sizeof key)  /* too long to be a known key */
+    if (key_len > sizeof key)  /* too long to be a known key */
         return FIELD_COUNT;
     key[key_len] = '\0';
     for (size_t i = 0; i < key_len; i++)
