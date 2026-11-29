@@ -1,0 +1,7 @@
+name: FormalLabs
+on: [push]
+jobs:
+  verify:
+    permissions:
+      id-token: write
+    uses: junejakushal/formallabs-hacksgiving/.github/workflows/verify.yml@6b464cb6d3f26e910c8c12f1257df51a79a8c1b9

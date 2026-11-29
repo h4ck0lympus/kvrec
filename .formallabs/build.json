@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "language": "c",
+  "std": "c11",
+  "sources": ["src/kvrec.c"],
+  "include_dirs": ["include"],
+  "harnesses": [{"name": "kvrec", "source": "fuzz/kvrec_fuzzer.c", "entry": "LLVMFuzzerTestOneInput"}]
+}
